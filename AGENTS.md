@@ -2,6 +2,8 @@
 
 用户说「使用 AiSoft L3 接管当前项目」时，按 [项目向导](.agents/skills/aisoft-l3-workpack/SKILL.md) 先识别项目状态。已接入就沿用现有规则，单独接管不启动业务开发。
 
+业务开发先按 [评审与开工](.agents/skills/aisoft-l3-workpack/references/review.md) 核实任务、版本与用户授权。必答提问后结束本轮，等真实回复，无超时默认。GUI 先展示静态方向并获批再做交互原型。认可界面不代表开工。执行或续做前必须通过对应的 review_gate.py check，缺少批准不得实现、测试或派发开发。
+
 项目接入或升级时落实 [分支设置](CONTRIBUTING.md#分支设置)。同步后如有待办，复查并补齐。
 
 1. 接到功能、缺陷或续做任务时遵循 [AiSoft L3 交付流程](docs/l3/README.md)。开工先读 README、[开发规范](CONTRIBUTING.md)、[当前状态](docs/status.md)、当前 Issue 及已有 PR。通过 Git 核对仓库、当前分支、基线提交与未提交改动。

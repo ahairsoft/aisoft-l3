@@ -14,6 +14,12 @@
 - **新电脑没有向导**　新项目可[使用模板创建仓库](https://github.com/ahairsoft/aisoft-l3/generate)，克隆后打开。已有项目可让 Codex「从 https://github.com/ahairsoft/aisoft-l3 安装 .agents/skills/aisoft-l3-workpack 到本机，再用它接管当前项目」。
 - **日常开发**　直接提出需求、描述故障或指定 Issue。按[交付流程](docs/l3/README.md)执行，已有项目不需要重复初始化。
 
+## 什么时候开始开发
+
+新项目和重大功能按「需求 → 设计方向 → 原型 → 明确开工」确认，无界面时略过设计阶段。普通界面迭代可在看过原型后一起确认方案和开工。只认可界面、未回复或要求调整时，Agent 应停在当前评审阶段。明确小缺陷可按项目约定直修。详见[评审与开工](.agents/skills/aisoft-l3-workpack/references/review.md)。
+
+版本检查只提示差异。已接入的项目可说「使用 AiSoft L3 接管当前项目，升级到最新规则」。共享模板更新不会自动覆盖各仓库。
+
 <details>
 <summary>手动配置与检查</summary>
 
