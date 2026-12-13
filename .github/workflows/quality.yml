@@ -19,3 +19,5 @@ jobs:
         run: python3 -B -m unittest discover -s tests -p test_branch_policy.py
       - name: Test task cleanup in temporary repositories
         run: python3 -B -m unittest discover -s tests -p test_finish_task.py
+      - name: Test read-only project detection
+        run: python3 -B -m unittest discover -s tests -p test_l3_intake.py

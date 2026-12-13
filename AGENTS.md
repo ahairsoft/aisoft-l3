@@ -1,5 +1,7 @@
 # AI 开发约定
 
+用户说「使用 AiSoft L3 接管当前项目」时，按 [项目向导](.agents/skills/aisoft-l3-workpack/SKILL.md) 先识别项目状态。已接入就沿用现有规则，单独接管不启动业务开发。
+
 项目接入或升级时落实 [分支设置](CONTRIBUTING.md#分支设置)。同步后如有待办，复查并补齐。
 
 1. 接到功能、缺陷或续做任务时遵循 [AiSoft L3 交付流程](docs/l3/README.md)。开工先读 README、[开发规范](CONTRIBUTING.md)、[当前状态](docs/status.md)、当前 Issue 及已有 PR。通过 Git 核对仓库、当前分支、基线提交与未提交改动。

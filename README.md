@@ -2,19 +2,20 @@
 
 把需求和 Bug 交给编码 Agent，按项目约定完成澄清、实现、测试、修复、构建和交接。GitHub Issue 记录目标与验收条件，PR 关联代码、实测结果和评审意见。生产发布由用户掌管。
 
-## 快速接入
+## 一句话开始
 
-| 使用场景 | 入口 |
-| --- | --- |
-| 新项目 | 使用 [GitHub 模板](https://github.com/ahairsoft/aisoft-l3/generate) 创建仓库，克隆后在项目中调用向导 |
-| 已有项目 | 从 [AiSoft L3 Skill](.agents/skills/aisoft-l3-workpack/SKILL.md) 按差异接入，保留已有项目规则与 CI |
-| 旧模板迁移 | 固定同一个规则版本，先试点，再按项目分别创建迁移 PR。合入后从新源检查更新 |
+在 Codex 中打开项目目录，输入
 
-在 Codex 中发出这条请求即可开始配置。
+> 使用 AiSoft L3 接管当前项目。
 
-> 用 $aisoft-l3-workpack 接入当前项目。核实开发环境、测试入口和构建方式，保留已有规则并列出待确认项。
+向导会检查现状，按需初始化、接入或升级。已经接入时直接沿用。只说接管会返回检查结果，附上需求即可开始讨论。例如「使用 AiSoft L3 接管当前项目，帮我设计订单筛选界面」。
 
-日常使用时直接说「为订单列表增加筛选」或「修复 Issue #42」。[交付流程](docs/l3/README.md) 说明何时需要确认、怎样处理失败以及如何恢复任务。项目需提供可执行的检查和权限。同步后可用 `python tooling/check_template_updates.py --strict` 验证规则版本。私有源需要相应的读取权限。
+- **有向导**　直接在空目录或已有项目使用。若未自动识别，输入「用 $aisoft-l3-workpack 接管当前项目」。
+- **新电脑没有向导**　新项目可[使用模板创建仓库](https://github.com/ahairsoft/aisoft-l3/generate)，克隆后打开。已有项目可让 Codex「从 https://github.com/ahairsoft/aisoft-l3 安装 .agents/skills/aisoft-l3-workpack 到本机，再用它接管当前项目」。
+- **日常开发**　直接提出需求、描述故障或指定 Issue。按[交付流程](docs/l3/README.md)执行，已有项目不需要重复初始化。
+
+<details>
+<summary>手动配置与检查</summary>
 
 ## 从模板开始
 
@@ -29,3 +30,5 @@
 9. PR 合并后确认主线已包含变更，保存任务证据，再删除远端开发分支并清理本地 worktree。仍需后续工作的分支保留到任务完成。
 
 仓库自检命令为 `python tooling/check_repo.py`，模板规则检查命令为 `python tooling/check_template_updates.py`，两者需要 Git 和 Python 3.9+。项目自身可使用任意工具链。协作流程的改进也通过本仓库的 Issue 和 PR 维护。已从模板创建的项目按需选择并移植后续改进。
+
+</details>
